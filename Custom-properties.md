@@ -1,5 +1,5 @@
-- Korte uitleg
+# Korte uitleg
 
-- Ervaring
+# Ervaring
 
-- Dark mode
+# Dark mode
