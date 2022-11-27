@@ -4,7 +4,7 @@ Voor de living-style-guide hadden we meerdere componenten bedacht en aangeleverd
 
 # Analyseren
 
-Om de benodigdheden voor het kleuren component in kaart te brengen heb ik mij bekommerd tot ons Miro-board en gezamenlijk Figma bestand. Op het Miro board had ik al wat informatie direct vanuit de styleguide verwerkt.
+Om de benodigdheden voor het kleuren component in kaart te brengen heb ik mij bekommerd tot ons Miro-board en gezamenlijk Figma bestand. Op het Miro board had ik al wat informatie direct vanuit de styleguide verwerkt. Ook hebben we gekeken naar de verschillende kleuren categorieën en hoe we deze konden toepassen.
 
 # Ontwerpen
 
