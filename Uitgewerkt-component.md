@@ -1,6 +1,6 @@
 # Kleuren component
 
-Voor de living-style-guide hadden we meerdere componenten bedacht en aangeleverd gekregen vanuit de opdracht instructions. Tijdens de taakverdeling gaf ik aan het component te willen behandelen die betrekking heeft tot de kleuren. Hier had ik voor gekozen, omdat ik al een idee had hoe ik dit wilde tonen, zodat de gebruiker makkelijk alle kleuren bij de hand zou hebben. Aangezien er toen geen andere componenten meer beschikbaar waren, voegde Wesley zich bij mij aan
+Voor de living-style-guide hadden we meerdere componenten bedacht en aangeleverd gekregen vanuit de opdracht instructions. Tijdens de taakverdeling gaf ik aan het component te willen behandelen die betrekking heeft tot de kleuren. Hier had ik voor gekozen, omdat ik al een idee had hoe ik dit wilde tonen, zodat de gebruiker makkelijk alle kleuren bij de hand zou hebben. Aangezien er toen geen andere componenten meer beschikbaar waren, voegde Wesley zich bij mij aan.
 
 # Analyseren
 
