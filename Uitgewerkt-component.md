@@ -8,7 +8,7 @@ Om de benodigdheden voor het kleuren component in kaart te brengen heb ik mij be
 
 # Ontwerpen
 
-Vervolgens hebben Wesley en ik in een apart Figma bestand meerdere ontwerpen gemaakt. Hierdoor kreeg het ontwerp door middel van divergeren en convergeren steeds meer vorm.
+Vervolgens hebben Wesley en ik in een apart Figma bestand meerdere ontwerpen gemaakt. Hierdoor kreeg het ontwerp door middel van divergeren en convergeren steeds meer vorm. Tijdens het bouwen merkte ik dat het ontwerp wel overzichtelijk was, maar niet perse handig. Nadat ik wat aanpassingen had aangebracht, vond ook Wesley het een beter ontwerp.
 
 # Bouwen
 
