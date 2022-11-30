@@ -19,7 +19,9 @@ Ik heb tijdens het maken van mijn website gemerkt dat custom properties als `--c
 Nu ik bezig ben om een darkmode te maken, komen m'n custom properties erg van pas. Door middel van een checkbox en een paar regels JavaScript, kan ik een data-theme aanroepen. Deze data-theme overschrijft simpelweg wat custom properties, waardoor de website er op een consistente manier compleet anders uit kan zien. Voordat ik custom properties kende, dacht ik dat alles met JavaScript aangepast moest worden. Dat was ontzettend veel werk geweest en nu heeft het eigenlijk maar één if-statement nodig. Nu sla ik de aanpassingen nog niet op in de local storage, dus zodra er genavigeerd word naar een ander html-bestand, word de dark-mode teniet gedaan. Om het script nog compacter te maken, gebruik ik een shorthand if-statement.
 
 light-dark-mode.js
+
 <img src="https://user-images.githubusercontent.com/112861614/204766071-e7568f0c-9d76-4bf3-a11d-4c79198bc383.png" width="700">
 
 styles.css
-![Schermafbeelding_20221130_110652](https://user-images.githubusercontent.com/112861614/204767719-db0ad377-29be-40c5-a2d9-490d1ee33723.png)
+
+<img src="https://user-images.githubusercontent.com/112861614/204767719-db0ad377-29be-40c5-a2d9-490d1ee33723.png" width="700">
