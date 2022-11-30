@@ -22,6 +22,8 @@ light-dark-mode.js
 
 <img src="https://user-images.githubusercontent.com/112861614/204766071-e7568f0c-9d76-4bf3-a11d-4c79198bc383.png" width="700">
 
+***
+
 styles.css
 
 <img src="https://user-images.githubusercontent.com/112861614/204767719-db0ad377-29be-40c5-a2d9-490d1ee33723.png" width="700">
