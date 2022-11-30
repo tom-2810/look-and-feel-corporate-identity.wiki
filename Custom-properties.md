@@ -1,5 +1,3 @@
-# Korte uitleg
-
 # Ervaring
 
 Ik maakte al wat gebruik van custom properties, om mijn code te structureren en consistent te maken.
