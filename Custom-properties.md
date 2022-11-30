@@ -3,7 +3,7 @@
 Ik maakte al wat gebruik van custom properties, om mijn code te structureren en consistent te maken.
 Voor de living-styleguide opdracht heb ik dit niet toegepast, omdat er geen herhaling plaats vind in de code. Daarentegen gebruiken we wel allemaal dezelfde layout, welke custom properties heeft. Maar dit zijn properties zoals, `--c-white` en `--c-black`, wat geen goede benamingen zijn aangezien het niets zegt over waarvoor ze dienen.
 
-Voor mijn website voor Vervoerregio Amsterdam gebruik ik wel veel custom properties, zoals `--c-achtergrond` en `--medium-size`. Hier heb ik vanaf het begin mee gewerkt, om later makkelijk alle waardes te kunnen aanpassen. Ook gebruik ik deze in media queries om de website responsive te maken.
+Voor mijn website Toolgankelijk gebruik ik wel veel custom properties, zoals `--c-achtergrond` en `--medium-size`. Hier heb ik vanaf het begin mee gewerkt, om later makkelijk alle waardes te kunnen aanpassen. Ook gebruik ik deze in media queries om de website responsive te maken.
 
 <img src="https://user-images.githubusercontent.com/112861614/204767160-97f670fd-91f0-428b-99e8-d2f0db14704f.png" width="400">
 <img src="https://user-images.githubusercontent.com/112861614/204767063-00cacb6d-f303-4379-9a7a-556074cb6735.png" width="400">
