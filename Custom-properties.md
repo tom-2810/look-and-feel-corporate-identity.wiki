@@ -12,7 +12,7 @@ Voor mijn website voor Vervoerregio Amsterdam gebruik ik wel veel custom propert
 
 ***
 
-Ik heb tijdens het maken van mijn website gemerkt dat custom properties als `--c-grijs: #ececec;` niet handig is, maar `--c-achtergrond: #f3f3f3;`. Dit brengt mij bij het volgende onderwerp.
+Ik heb tijdens het maken van mijn website gemerkt dat custom properties als `--c-grijs: #ececec;` niet handig is, maar `--c-achtergrond: #f3f3f3;`. Dit brengt mij bij het volgende onderwerp. En ik structureer mijn css-bestanden zo in dat ik bovenaan alle gebruikte html elementen heb staan, vervolgens classes en id's in html-bestand volgorde, met als laatste media queries gesorteerd op scherm grootte.
 
 # Dark mode
 
