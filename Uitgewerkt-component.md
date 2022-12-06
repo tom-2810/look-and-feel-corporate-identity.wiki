@@ -32,7 +32,7 @@ Binnen een `<script>` tag:
 
 Uiteindelijk vond ik dit best een leuke oplossing, om met weinig code dit voor mekaar te krijgen. Toch vind ik het niet heel verstandig om een stukje tekst als waarde op te halen. Dit is namelijk foutgevoelig, terwijl een lijst in JavaScript dit misschien zou kunnen voorkomen.
 
-Live link naar [Kleure](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/kleuren.html)
+Live link naar [Kleuren Component](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/kleuren.html)
 
 # Integreren
 
