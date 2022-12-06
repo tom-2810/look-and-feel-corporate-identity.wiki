@@ -45,3 +45,5 @@ Helaas bleek het algemene stylesheet bestand wat specifieke styling te overschri
 # Resultaat
 
 <img src="https://user-images.githubusercontent.com/112861614/205949314-fd600428-f24c-4dc0-b02e-0dc8e5bb5fa5.png" width="500">
+
+Live link naar [Kleuren Component](https://styleguide-vervoerregioamsterdam.student.fdnd.nl/kleuren.html)
