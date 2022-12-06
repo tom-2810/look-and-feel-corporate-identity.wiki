@@ -14,7 +14,7 @@ Vervolgens hebben Wesley en ik in een apart Figma bestand meerdere ontwerpen gem
 
 <img src="https://user-images.githubusercontent.com/112861614/205948556-eef54b66-c2b1-4089-8c16-a150648647b8.png" height="500">
 <img src="https://user-images.githubusercontent.com/112861614/205948743-4f12ba47-78c7-456f-b4f7-8732a9967280.png" height="500">
-<img src="https://user-images.githubusercontent.com/112861614/205948948-91dd0f7f-8904-4f6a-b2f6-6a32a21259c0.png" width="500">
+<img src="https://user-images.githubusercontent.com/112861614/205948948-91dd0f7f-8904-4f6a-b2f6-6a32a21259c0.png" width="650">
 
 # Bouwen
 
