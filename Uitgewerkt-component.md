@@ -10,7 +10,7 @@ Om de benodigdheden voor het kleuren component in kaart te brengen heb ik mij be
 
 # Ontwerpen
 
-Vervolgens hebben Wesley en ik in een apart Figma bestand meerdere ontwerpen gemaakt. Hierdoor kreeg het ontwerp door middel van divergeren en convergeren steeds meer vorm. Tijdens het bouwen merkte ik dat het ontwerp wel overzichtelijk was, maar niet perse handig. Nadat ik wat aanpassingen had aangebracht, vond ook Wesley het een beter ontwerp.
+Vervolgens hebben Wesley en ik in een apart [Figma bestand](https://www.figma.com/file/C12YIboNg77PQXHJPHDXrK/Kleurtjes?node-id=0%3A1&t=jNcnHdcpXrZdQvI6-1) meerdere ontwerpen gemaakt. Hierdoor kreeg het ontwerp door middel van divergeren en convergeren steeds meer vorm. Tijdens het bouwen merkte ik dat het ontwerp wel overzichtelijk was, maar niet perse handig. Nadat ik wat aanpassingen had aangebracht, vond ook Wesley het een beter ontwerp.
 
 <img src="https://user-images.githubusercontent.com/112861614/205948556-eef54b66-c2b1-4089-8c16-a150648647b8.png" height="500">
 <img src="https://user-images.githubusercontent.com/112861614/205948743-4f12ba47-78c7-456f-b4f7-8732a9967280.png" height="500">
